@@ -1,5 +1,5 @@
 # 💫 About Me:
-🔭 I'm currently working on AI-powered CivicLens Platform, DSA for placements, and scalable backend development with FastAPI & MongoDB.<br><br>👯 I'm looking to collaborate on Open-source AI/ML, Full-Stack, Backend, and Data Analytics projects.<br><br>🤝 I'm looking for help with Production-ready AI systems, MLOps, Cloud (AWS), and scalable system design.<br><br>🌱 I'm currently learning Advanced DSA, System Design, Generative AI, AWS Cloud, and FastAPI.<br><br>💬 Ask me about Python, AI/ML, FastAPI, Power BI, MongoDB, Git, and Genshin Impact.<br><br>⚡ Fun fact: I enjoy turning real-world problems into AI-powered solutions.
+🔭 I'm currently working on AI-powered CivicLens Platform, DSA for placements, and scalable backend development with FastAPI & MongoDB.<br><br>👯 I'm looking to collaborate on Open-source AI/ML, Full-Stack, Backend, and Data Analytics projects.<br><br>🤝 I'm looking for help with Production-ready AI systems, MLOps, Cloud (AWS), and scalable system design.<br><br>🌱 I'm currently learning Advanced DSA, System Design, Generative AI, AWS Cloud, and FastAPI.<br><br>💬 Ask me about Python, AI/ML, FastAPI, Power BI, MongoDB, Git.<br><br>⚡ Fun fact: I enjoy turning real-world problems into AI-powered solutions.
 
 
 ## 🌐 Socials:
